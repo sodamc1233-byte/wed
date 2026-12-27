@@ -1,0 +1,6 @@
+{
+  "name": "Digital Portfolio — Thái Phạm Anh Khoa",
+  "description": "Hồ sơ năng lực số cá nhân môn Nhập môn công nghệ số và ứng dụng trí tuệ nhân tạo (Kì 1 năm 2026–2027) của Thái Phạm Anh Khoa, MSSV 26002632, K71 ngành Địa Chất Học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
