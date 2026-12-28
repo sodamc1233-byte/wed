@@ -14,7 +14,7 @@ export function getSafeLocalAssetUrl(rawUrl: string): string {
   if (trimmed.includes('..') || trimmed.includes('\\')) {
     return '';
   }
-  return trimmed;
+  return `${import.meta.env.BASE_URL}${trimmed.replace(/^\/+/, '')}`;
 }
 
 /**
